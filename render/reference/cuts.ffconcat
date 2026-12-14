@@ -1,0 +1,8 @@
+ffconcat version 1.0
+file video.mp4
+outpoint 365.615250
+duration 365.615250
+file clip.mp4
+duration 4.004000
+file video.mp4
+inpoint 369.619250

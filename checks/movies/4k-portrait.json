@@ -1,0 +1,67 @@
+{
+  "file": "media/Movies/Kingsman - Free Bird - Rotoscope 4K Portrait.mp4",
+  "bytes": 1246118649,
+  "sha256": "73b5c69d7285265c15a9ad84fb2486a7dd709c04e413c9ad434e2cd33cc53c3c",
+  "video": {
+    "width": 2160,
+    "height": 3840,
+    "codec_name": "h264",
+    "codec_tag_string": "avc1",
+    "profile": "High",
+    "pix_fmt": "yuv420p",
+    "avg_frame_rate": "24000/1001",
+    "time_base": "1/24000",
+    "color_primaries": "bt709",
+    "color_space": "bt709",
+    "color_transfer": "bt709",
+    "color_range": "tv"
+  },
+  "frame_count": 11023,
+  "step_ticks": 1001,
+  "duration_ticks": 11034023,
+  "duration_seconds": 459.75095833333336,
+  "active_height": 904,
+  "chapters": [
+    "Kentucky",
+    "Free Bird",
+    "Aftermath",
+    "Outside the Church"
+  ],
+  "timed_packets_sha256": {
+    "2": "be6b9e53fe90db9349c321f1f7d85a74c5207bdd39109607fb0bcae969972d0d",
+    "6": "702d4b565cbaf57c1f60d7ae61536ec09fd072398aaa08f0389e835d1f73be6b"
+  },
+  "audio": [
+    {
+      "channels": 2,
+      "rate": 44100,
+      "sha256": "0375dc71d32576323f509aef209e3d379fe17aa3d84f3fa89af535981712ddee",
+      "packets": 19800,
+      "default": true
+    },
+    {
+      "channels": 6,
+      "rate": 48000,
+      "sha256": "52e7dff6fe32c76dc4857a60f4521623fbd4defaaccafb344fbbc7fb57526304",
+      "packets": 21551,
+      "default": false
+    }
+  ],
+  "decoded_frames": 11023,
+  "audio_decoded": true,
+  "compare": {
+    "frames": 11023,
+    "method": "384 x 160 active picture, luma values on 0 to 255 scale against released 4K",
+    "mean_absolute_error": 0.2755211520019811,
+    "max_frame_mean_absolute_error": 0.7410531640052795,
+    "worst_frame_by_mean_absolute_error": 4568,
+    "min_correlation": 0.9992073774337769,
+    "worst_frame_by_correlation": 6660,
+    "mean_correlation": 0.9999009758615238,
+    "max_extra_bright_fraction": 3.255208333333333e-05,
+    "max_motion_difference": 0.28818511962890625,
+    "unexpected_repeats": [],
+    "unexpected_cuts": [],
+    "master_sha256": "760836b30f00b3179f38c770e37e4b9102461768e9401f0426e200e66ca8cb94"
+  }
+}

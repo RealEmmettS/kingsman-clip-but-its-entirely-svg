@@ -1,0 +1,21 @@
+{
+  "offline": true,
+  "engine": "webkit",
+  "drawings": [
+    "09100.svg",
+    "09099.svg",
+    "09100.svg",
+    "09101.svg",
+    "11022.svg",
+    "00000.svg",
+    "02780.svg",
+    "09100.svg",
+    "00461.svg",
+    "09100.svg"
+  ],
+  "errors": [],
+  "remote_requests": [],
+  "original_download_sha256": "e731c073a1645a7afee8e8e9bcd11cd42dd98944f498a9ce771105b8b6d09dbb",
+  "different_file_rejected": true,
+  "passed": true
+}

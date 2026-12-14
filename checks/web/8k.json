@@ -1,0 +1,16 @@
+{
+  "edition": "8k",
+  "master_sha256": "7becbd1fc0fb6434139e4704ad3927cc030ba333c00aeeb999277b9a4fd36d34",
+  "web_sha256": "84bca900795d79c9efc662efd08ae47ef9453be654fd452ccfa439364a3a3f25",
+  "frames": 11023,
+  "active_width": 7680,
+  "active_height": 3216,
+  "pixel_format": "yuv420p10le",
+  "method": "PSNR and SSIM between the two aligned MP4s at native resolution, excluding letterboxing.",
+  "pooled_psnr_db": 49.866277,
+  "lowest_frame_psnr_db": 39.26,
+  "lowest_psnr_frame": 4618,
+  "mean_ssim": 0.9944411,
+  "min_ssim": 0.960758,
+  "lowest_ssim_frame": 4618
+}

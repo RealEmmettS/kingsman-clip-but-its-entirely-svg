@@ -1,0 +1,67 @@
+{
+  "file": "media/Web/Free Bird - 8K.mp4",
+  "bytes": 2142933052,
+  "sha256": "84bca900795d79c9efc662efd08ae47ef9453be654fd452ccfa439364a3a3f25",
+  "video": {
+    "width": 7680,
+    "height": 4320,
+    "codec_name": "hevc",
+    "codec_tag_string": "hvc1",
+    "profile": "Main 10",
+    "pix_fmt": "yuv420p10le",
+    "avg_frame_rate": "24000/1001",
+    "time_base": "1/24000",
+    "color_primaries": "bt709",
+    "color_space": "bt709",
+    "color_transfer": "bt709",
+    "color_range": "tv"
+  },
+  "frame_count": 11023,
+  "step_ticks": 1001,
+  "duration_ticks": 11034023,
+  "duration_seconds": 459.75095833333336,
+  "active_height": 3216,
+  "chapters": [
+    "Kentucky",
+    "Free Bird",
+    "Aftermath",
+    "Outside the Church"
+  ],
+  "timed_packets_sha256": {
+    "2": "be6b9e53fe90db9349c321f1f7d85a74c5207bdd39109607fb0bcae969972d0d",
+    "6": "702d4b565cbaf57c1f60d7ae61536ec09fd072398aaa08f0389e835d1f73be6b"
+  },
+  "audio": [
+    {
+      "channels": 2,
+      "rate": 44100,
+      "sha256": "0375dc71d32576323f509aef209e3d379fe17aa3d84f3fa89af535981712ddee",
+      "packets": 19800,
+      "default": true
+    },
+    {
+      "channels": 6,
+      "rate": 48000,
+      "sha256": "52e7dff6fe32c76dc4857a60f4521623fbd4defaaccafb344fbbc7fb57526304",
+      "packets": 21551,
+      "default": false
+    }
+  ],
+  "decoded_frames": 11023,
+  "audio_decoded": true,
+  "compare": {
+    "frames": 11023,
+    "method": "384 x 160 active picture, luma values on 0 to 255 scale against released 4K",
+    "mean_absolute_error": 0.30678599645684185,
+    "max_frame_mean_absolute_error": 0.6335504055023193,
+    "worst_frame_by_mean_absolute_error": 4619,
+    "min_correlation": 0.9994088411331177,
+    "worst_frame_by_correlation": 3166,
+    "mean_correlation": 0.9999763746124467,
+    "max_extra_bright_fraction": 0.0,
+    "max_motion_difference": 0.21201133728027344,
+    "unexpected_repeats": [],
+    "unexpected_cuts": [],
+    "master_sha256": "760836b30f00b3179f38c770e37e4b9102461768e9401f0426e200e66ca8cb94"
+  }
+}

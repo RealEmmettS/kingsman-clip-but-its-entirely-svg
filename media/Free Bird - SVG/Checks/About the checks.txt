@@ -1,0 +1,76 @@
+FRAME CHECKS     /     Free Bird
+
+The source was the supplied Kingsman - The Secret Service - Free Bird
+Church Scene (4K HDR).mp4. The source, UHD movie and player preview share
+all 11,023 frame times. The first frame is 00000. Multiply its number or
+any other frame number by 1001/24000 for the time in seconds.
+
+The drawings were traced and checked by software. For the final movies,
+separate processes read the SVG paths directly and painted them at each
+picture size. The full project includes the SHA-256 of each uncompressed
+picture under checks/surfaces.csv. Selected frames were
+also inspected side by side, including the doorway and examples with
+large differences. This is a vector interpretation. Skin, fabric, foliage,
+screen patterns and grain have less fine detail. Blurred motion in the
+footage can still look soft in the drawings.
+
+Strong source edge samples matched in the finished 4K movie
+
+    Whole clip         310,480,824 of 314,921,482 (98.59%)
+    Doorway shot       3,832,590 of 3,843,304 (99.72%)
+    Frame 09100        33,969 of 34,056 (99.74%)
+
+The counts measure edge points with a nearby match.
+The test uses the 1536 × 644 tracing grid. It checks local maxima of the
+Sobel gradient at or above 24 luma levels with neighboring support. To
+match, a rendered gradient must land in the same cell or one of the eight
+adjacent cells, face within about 33 degrees of the reference direction
+and retain at least half of its contrast along that direction. The source
+uses an approximate HDR-to-SDR luminance mapping. Changes in shading,
+texture or color can affect these counts.
+
+The SVG geometry check read the individual path commands and verified
+that all 124,291,774 contours return to their starting point before the
+close command. A closed path can still differ from a photographic edge.
+The separate edge comparison above checks the visible result.
+
+Files in this folder
+
+  integrity.csv
+    Frame number, presentation time in ticks of 1/24000 second, bytes,
+    path count and SHA-256 of each standalone SVG.
+
+  closed-paths.csv
+    Number of closed contours, line and curve segments, drawing nodes and
+    endpoints that did not coincide. A single path can hold many contours.
+
+  quality.csv
+    Per-frame measurements taken while drawing. Each frame was rendered
+    from the same path coordinates and colors used to write its SVG. The
+    tracing grid was compared to the color-mapped source. Differences in
+    edge contrast and brightness guided extra layers of local shading.
+    The before and after columns refer to this refinement within each
+    frame. 10,596 frames received one pass, 267 received two
+    and 160 received three.
+
+    mae       Mean absolute difference in luma on a 0–255 scale
+    excess    Fraction above 232 where reference luma was below 205
+    missed    Fraction of strong two-cell contrast samples retaining
+              less than 48% at the exact location
+    luma      Average picture brightness on the same scale
+
+  edge-checks.csv
+    The independent test described above, run in both directions. The gap
+    and extra columns count connected clusters of unmatched samples at
+    least eight cells across. Largest spans and their center positions
+    use grid coordinates from the top left. Matched contrast weights
+    the source samples by their gradient strengths.
+
+  render-checks.csv
+    Full-length comparison of the decoded UHD movie with the original at
+    384 × 160. It records overall luma differences, correlations, changes
+    from the prior frame, and the fraction of samples at or above 235
+    where the reference was below 208.
+
+  Audio.txt
+    Hashes of the original compressed audio payloads.

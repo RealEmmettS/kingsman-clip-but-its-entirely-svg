@@ -1,0 +1,39 @@
+FREE BIRD   /   SVG ROTOSCOPE
+
+Open Free Bird.svg directly in Chrome or Safari. Click the picture to start.
+Keep the extracted folder together. Finder and illustration apps may only
+display the cover still.
+
+Press D to inspect the doorway at frame 09100. Use the left and right
+arrows to check the scratches, window lattice and panel edges in motion.
+
+  Space              Play or pause
+  Left / Right       Step one vector frame
+  Shift + arrow      Move 24 frames
+  1 / 2 / 3 / 4      Kentucky / Free Bird / Aftermath / Outside the Church
+  D                  Pause on the doorway example
+  Home / End         First or last frame
+  V                  Switch between Smooth and Live SVG
+  M / F              Mute or toggle full screen
+
+Smooth plays a 1920 × 804 video rendered from the same paths, with the
+original stereo audio. Pause, step or scrub to examine the vector frames.
+Live SVG draws the files in Frames during playback. Browsers can fall
+behind on dense artwork. The separate 4K, 8K and 16K landscape masters
+have both original audio tracks. In the complete project, open Watch
+Free Bird.html for the offline film page or choose a file in media/Movies.
+
+The 11,023 individual drawings in Frames use filled paths and a background
+rectangle. The layers are named for their tone, color or local detail.
+To edit a drawing, open its five-digit SVG file in a vector editor.
+Keep its name and dimensions, then reload the player in Live SVG mode.
+To see edits in a movie, render it again using the project guide in
+agents.md. The pre-rendered movies keep the original artwork until then.
+
+The clip runs for 7 minutes and 39.75 seconds at 24000/1001 frames per
+second. The SVGs cover the 3840 × 1608 picture. The landscape movies
+add the black bars. The supplied HDR footage was mapped to SDR
+for consistent highlights in the SVG and video versions.
+
+Stereo.m4a and Surround.m4a contain the original AAC tracks. The Checks
+folder documents the comparisons for each frame.

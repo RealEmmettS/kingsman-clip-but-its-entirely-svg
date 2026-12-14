@@ -1,0 +1,25 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+/work/
+/build/
+/media/Source/
+/media/Movies/
+/media/Free Bird - SVG/Frames/
+/media/Free Bird - SVG/Playback.mp4
+/media/Free Bird - SVG/*.m4a
+/media/Comparisons/*.mp4
+*.part
+/media/Web/
+/media/Proof/
+/Check the movies.html
+/Watch Free Bird.html
+.vercel/
+node_modules/
+
+/Inspect SVG frames.html
+/Free Bird - SVG Proof.zip
+/Free Bird - SVG.zip

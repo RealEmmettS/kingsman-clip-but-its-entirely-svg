@@ -1,0 +1,398 @@
+{
+  "initial_sha256": "a850c2ba217db99e922ad6a24450cff5488788bbf8b78748c1504233dad353f1",
+  "hevc_configuration": "SHA256:68066562ec0e6b6244b6221e2237a1e83deb88b6ca4ceadc08d98e4b2352c69c",
+  "before_sha256": "71a05eabac0b339dd8dc5e82e46cedd3c9b9ee696684bf8a37b50c71fc6e1924",
+  "initial_camera_sha256": "80a5f30dcbb6914ec261d31c4b8ee5251654f7c5d25740ebb18375300827a7bf",
+  "eight_camera_sha256": "d05e7b97b26637d2a06e79bced8f6eb82be56de0788130424740075e11fc015e",
+  "ranges": [
+    [
+      3154,
+      3168
+    ],
+    [
+      3312,
+      3360
+    ],
+    [
+      4894,
+      4944
+    ],
+    [
+      5179,
+      5232
+    ],
+    [
+      5290,
+      5352
+    ],
+    [
+      5365,
+      5424
+    ],
+    [
+      5496,
+      5568
+    ],
+    [
+      5866,
+      5904
+    ],
+    [
+      5914,
+      5976
+    ],
+    [
+      7060,
+      7080
+    ],
+    [
+      7141,
+      7152
+    ],
+    [
+      7258,
+      7272
+    ],
+    [
+      7363,
+      7416
+    ]
+  ],
+  "reviewed_frames": [
+    3154,
+    3155,
+    3163,
+    3352,
+    4894,
+    4936,
+    5179,
+    5180,
+    5182,
+    5183,
+    5185,
+    5186,
+    5188,
+    5189,
+    5191,
+    5192,
+    5194,
+    5195,
+    5196,
+    5199,
+    5200,
+    5291,
+    5294,
+    5297,
+    5298,
+    5299,
+    5300,
+    5303,
+    5365,
+    5366,
+    5368,
+    5370,
+    5372,
+    5497,
+    5867,
+    5869,
+    5870,
+    5871,
+    5873,
+    5914,
+    7060,
+    7142,
+    7258,
+    7363,
+    7364,
+    7366,
+    7367
+  ],
+  "triggers": {
+    "3154": [
+      "mean over 4x4",
+      "mean over 8x8",
+      "peak",
+      "samples above 32",
+      "excess edge span"
+    ],
+    "3155": [
+      "mean over 4x4",
+      "peak",
+      "samples above 32"
+    ],
+    "3163": [
+      "mean over 4x4",
+      "mean over 8x8",
+      "peak",
+      "samples above 32",
+      "excess edge samples",
+      "excess edge span"
+    ],
+    "3352": [
+      "mean over 4x4",
+      "mean over 8x8",
+      "peak",
+      "samples above 32",
+      "excess edge samples",
+      "excess edge span"
+    ],
+    "4894": [
+      "mean over 4x4",
+      "mean over 8x8",
+      "peak",
+      "samples above 32",
+      "excess edge samples",
+      "excess edge span"
+    ],
+    "4936": [
+      "mean over 4x4",
+      "mean over 8x8",
+      "peak",
+      "samples above 32",
+      "excess edge span"
+    ],
+    "5179": [
+      "mean over 8x8"
+    ],
+    "5180": [
+      "mean over 4x4",
+      "mean over 8x8",
+      "peak",
+      "samples above 32",
+      "excess edge samples",
+      "excess edge span"
+    ],
+    "5182": [
+      "mean over 4x4",
+      "mean over 8x8",
+      "peak",
+      "samples above 32",
+      "excess edge samples"
+    ],
+    "5183": [
+      "mean over 4x4",
+      "mean over 8x8",
+      "peak",
+      "samples above 32",
+      "excess edge samples"
+    ],
+    "5185": [
+      "mean over 4x4",
+      "mean over 8x8",
+      "peak",
+      "samples above 32",
+      "excess edge samples",
+      "excess edge span"
+    ],
+    "5186": [
+      "mean over 4x4",
+      "mean over 8x8",
+      "peak",
+      "samples above 32",
+      "excess edge samples",
+      "excess edge span"
+    ],
+    "5188": [
+      "mean over 4x4",
+      "mean over 8x8",
+      "peak",
+      "samples above 32"
+    ],
+    "5189": [
+      "mean over 4x4",
+      "mean over 8x8",
+      "peak",
+      "samples above 32",
+      "excess edge samples"
+    ],
+    "5191": [
+      "mean over 4x4",
+      "peak"
+    ],
+    "5192": [
+      "mean over 4x4",
+      "mean over 8x8",
+      "peak",
+      "samples above 32"
+    ],
+    "5194": [
+      "mean over 4x4",
+      "mean over 8x8",
+      "peak",
+      "samples above 32"
+    ],
+    "5195": [
+      "peak"
+    ],
+    "5196": [
+      "peak"
+    ],
+    "5199": [
+      "excess edge span"
+    ],
+    "5200": [
+      "excess edge span"
+    ],
+    "5291": [
+      "mean over 4x4",
+      "mean over 8x8",
+      "peak",
+      "samples above 32",
+      "excess edge samples",
+      "excess edge span"
+    ],
+    "5294": [
+      "mean over 4x4",
+      "mean over 8x8",
+      "peak",
+      "samples above 32"
+    ],
+    "5297": [
+      "mean over 4x4",
+      "mean over 8x8",
+      "peak"
+    ],
+    "5298": [
+      "mean over 4x4",
+      "mean over 8x8",
+      "peak"
+    ],
+    "5299": [
+      "mean over 8x8"
+    ],
+    "5300": [
+      "mean over 4x4",
+      "mean over 8x8"
+    ],
+    "5303": [
+      "mean over 4x4",
+      "mean over 8x8"
+    ],
+    "5365": [
+      "mean over 4x4",
+      "mean over 8x8",
+      "peak",
+      "samples above 32",
+      "excess edge samples",
+      "excess edge span"
+    ],
+    "5366": [
+      "mean over 4x4",
+      "mean over 8x8",
+      "peak",
+      "samples above 32",
+      "excess edge samples",
+      "excess edge span"
+    ],
+    "5368": [
+      "mean over 4x4",
+      "mean over 8x8",
+      "peak",
+      "samples above 32",
+      "excess edge samples",
+      "excess edge span"
+    ],
+    "5370": [
+      "mean over 4x4",
+      "mean over 8x8",
+      "peak",
+      "samples above 32",
+      "excess edge span"
+    ],
+    "5372": [
+      "mean over 4x4"
+    ],
+    "5497": [
+      "mean over 4x4",
+      "mean over 8x8",
+      "peak",
+      "samples above 32",
+      "excess edge samples",
+      "excess edge span"
+    ],
+    "5867": [
+      "mean over 4x4",
+      "mean over 8x8",
+      "peak",
+      "samples above 32",
+      "excess edge samples",
+      "excess edge span"
+    ],
+    "5869": [
+      "mean over 4x4",
+      "mean over 8x8",
+      "peak"
+    ],
+    "5870": [
+      "mean over 4x4",
+      "mean over 8x8",
+      "excess edge samples",
+      "excess edge span"
+    ],
+    "5871": [
+      "mean over 4x4"
+    ],
+    "5873": [
+      "mean over 4x4"
+    ],
+    "5914": [
+      "mean over 4x4",
+      "mean over 8x8",
+      "peak",
+      "samples above 32",
+      "excess edge span"
+    ],
+    "7060": [
+      "mean over 4x4",
+      "mean over 8x8",
+      "peak",
+      "samples above 32"
+    ],
+    "7142": [
+      "mean over 4x4",
+      "mean over 8x8",
+      "peak",
+      "samples above 32"
+    ],
+    "7258": [
+      "mean over 4x4",
+      "mean over 8x8",
+      "peak",
+      "samples above 32",
+      "excess edge samples",
+      "excess edge span"
+    ],
+    "7363": [
+      "mean over 4x4",
+      "mean over 8x8",
+      "peak",
+      "samples above 32",
+      "excess edge samples",
+      "excess edge span"
+    ],
+    "7364": [
+      "mean over 4x4",
+      "mean over 8x8",
+      "peak",
+      "samples above 32",
+      "excess edge samples",
+      "excess edge span"
+    ],
+    "7366": [
+      "mean over 4x4",
+      "mean over 8x8",
+      "peak",
+      "samples above 32",
+      "excess edge samples",
+      "excess edge span"
+    ],
+    "7367": [
+      "mean over 4x4",
+      "mean over 8x8",
+      "peak",
+      "samples above 32",
+      "excess edge samples",
+      "excess edge span"
+    ]
+  }
+}

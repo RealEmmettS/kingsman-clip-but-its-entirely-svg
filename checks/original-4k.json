@@ -1,0 +1,82 @@
+{
+  "edition": "Earlier 4K movie, before the isolated SVG repaint. This record identifies the file by hash. See proof.json for the published version.",
+  "sha256": "939eefb1defec72446b3fffc388c9624db9912f125bc80992faa27d30930d5d1",
+  "bytes": 2738380236,
+  "audio": [
+    {
+      "channels": 6,
+      "rate": 48000,
+      "sha256": "52e7dff6fe32c76dc4857a60f4521623fbd4defaaccafb344fbbc7fb57526304",
+      "packets": 21551,
+      "default": true
+    },
+    {
+      "channels": 2,
+      "rate": 44100,
+      "sha256": "0375dc71d32576323f509aef209e3d379fe17aa3d84f3fa89af535981712ddee",
+      "packets": 19800,
+      "default": false
+    }
+  ],
+  "timed_packets_sha256": {
+    "6": "702d4b565cbaf57c1f60d7ae61536ec09fd072398aaa08f0389e835d1f73be6b",
+    "2": "be6b9e53fe90db9349c321f1f7d85a74c5207bdd39109607fb0bcae969972d0d"
+  },
+  "redraw_comparison": {
+    "frames": 11023,
+    "first": 0,
+    "last": 11022,
+    "time_base": "1/24000",
+    "ticks_per_frame": 1001,
+    "duration_seconds": 459.75095833333336,
+    "geometry": {
+      "tone": 207462,
+      "tint": 183228,
+      "refine": 42690,
+      "paths": 435257,
+      "bytes": 14382359946,
+      "contours": 124291774,
+      "line_segments": 997179172,
+      "quadratic_curves": 972469493,
+      "restore": 1617,
+      "fine": 260
+    },
+    "unclosed_contours": 0,
+    "correction_passes": {
+      "1": 10596,
+      "2": 267,
+      "3": 160
+    },
+    "mean_absolute_luma_error": {
+      "before": 3.85448129728749,
+      "after": 3.62935063866461
+    },
+    "reference_edge_match_4k": {
+      "all": {
+        "matched": 310478554,
+        "total": 314921482,
+        "percent": 98.5892
+      },
+      "doorway": {
+        "matched": 3832478,
+        "total": 3843304,
+        "percent": 99.7183
+      },
+      "09100": {
+        "matched": 33973,
+        "total": 34056,
+        "percent": 99.7563
+      }
+    },
+    "independent_svg_redraw_vs_encoded_4k": {
+      "frames": 11023,
+      "pooled_psnr_db": 50.518994,
+      "avg_frame_psnr_db": 51.37028,
+      "min_frame_psnr_db": 38.85,
+      "min_frame": 6318,
+      "max_frame_psnr_db": 62.7,
+      "max_frame": 3168,
+      "method": "FFmpeg PSNR on BT.709 YUV420P at 3840 x 2160 with letterboxing. Pooled error and arithmetic mean of individual frame scores are reported separately."
+    }
+  }
+}

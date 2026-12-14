@@ -1,2 +1,19 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+media/** -text
+checks/*.csv -text
+checks/**/*.csv -text whitespace=cr-at-eol
+docs/assets/*.svg -text
+docs/proof/drawings.js -text -diff linguist-generated=true
+docs/proof/check/catalog.js -text -diff linguist-generated=true
+docs/proof/09100-layers.svg -text -diff linguist-generated=true
+docs/proof/doorway-motion.svg -text -diff linguist-generated=true
+media/Comparisons/09100-layers.svg -text -diff linguist-generated=true
+*.mp4 binary
+*.m4a binary
+*.jpg binary
+*.png binary
+
+# Preserve the original CSV byte streams, including CRLF output from Python.
+media/**/*.csv -text whitespace=cr-at-eol
+media/Comparisons/doorway-motion.svg -text -diff linguist-generated=true

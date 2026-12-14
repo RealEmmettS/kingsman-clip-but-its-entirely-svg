@@ -1,0 +1,19 @@
+{
+  "chrome": "158.0.8127.108",
+  "frames": 11023,
+  "verified_svg_hashes": 11023,
+  "drawing_size": [
+    3840,
+    1608
+  ],
+  "fully_opaque": 11023,
+  "network_requests": 0,
+  "distinct_chrome_rgba_hashes": 11023,
+  "movie_sha256": "760836b30f00b3179f38c770e37e4b9102461768e9401f0426e200e66ca8cb94",
+  "table_sha256": "bd98bdfff35f7418c9c7bfc8d92b3463880cdb847c43e640e7a4d7a23ac92c81",
+  "method": "Each file decoded by offline Chrome at its intrinsic size. RGB error on 480 by 201 block averages against the decoded 4K master. Channel range 0 to 255. The browser was closed before movie decoding.",
+  "mean_rgb_mae": 1.575252,
+  "max_rgb_mae": 2.86705,
+  "max_rgb_mae_frame": 5923,
+  "pooled_psnr_db": 42.109595
+}

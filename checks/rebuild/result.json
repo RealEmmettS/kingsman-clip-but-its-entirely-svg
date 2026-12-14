@@ -1,0 +1,22 @@
+{
+  "release_mp4_sha256": "760836b30f00b3179f38c770e37e4b9102461768e9401f0426e200e66ca8cb94",
+  "silent_rebuild_mp4_sha256": "972d4336dcb19f7fd53e0ac6bab2d1ea6009b48e556c76e55a79c06ba84d17df",
+  "configuration": {
+    "codec_name": "h264",
+    "width": 3840,
+    "height": 2160,
+    "pix_fmt": "yuv420p",
+    "time_base": "1/24000",
+    "extradata_hash": "SHA256:05e6788266c2397ab2caa0d7fcd22a2088b4d311e9d58d66ca09b7729b99b67f"
+  },
+  "same_configuration": true,
+  "pictures": 11023,
+  "same_timing_and_flags": 11023,
+  "byte_identical_pictures": 11023,
+  "release_video_bytes": 2666060151,
+  "release_video_sha256": "4fffcc7ad27737e33d330885e5e34bfcf48f20bacd75d62559a0c16847413767",
+  "rebuilt_video_sha256": "4fffcc7ad27737e33d330885e5e34bfcf48f20bacd75d62559a0c16847413767",
+  "hash_scope": "Concatenation of the H.264 sample payloads in decode order, without the MP4 wrapper or audio.",
+  "comparison": "Each pair was compared directly as bytes. The CSV is sorted by display frame.",
+  "table_sha256": "148610ec47698948335ce979efbf428d82dbd6ada7017ea841bbf9f910c37bdd"
+}

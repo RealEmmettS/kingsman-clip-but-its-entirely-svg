@@ -1,0 +1,22 @@
+{
+  "files": 11023,
+  "first": "00000.svg",
+  "last": "11022.svg",
+  "verified_against_frame_index": true,
+  "svg_bytes": 14382359946,
+  "allowed_elements": [
+    "svg",
+    "title",
+    "rect",
+    "path"
+  ],
+  "background_rectangles": 11023,
+  "filled_paths": 435257,
+  "paired_move_and_close_commands": 124291774,
+  "other_elements": 0,
+  "image_video_script_or_external_resource_elements": 0,
+  "distinct_drawings_without_frame_titles": 11023,
+  "adjacent_equal_drawings": 0,
+  "sha256_of_concatenated_binary_file_digests_in_frame_order": "31f19676b2100119487e2d6e7bbecdfa33aa6278777be02587fc5441b1a758a3",
+  "scope": "Reads SVG XML and solid fills only. The separate redraw test checks geometric endpoints and the movie."
+}

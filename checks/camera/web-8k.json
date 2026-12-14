@@ -1,0 +1,47 @@
+{
+  "file": "media/Web/Free Bird - 8K.mp4",
+  "movie_sha256": "84bca900795d79c9efc662efd08ae47ef9453be654fd452ccfa439364a3a3f25",
+  "reference_sha256": "0ad8b210955da9e748a0f7ab1a20eac80baab79961fc0a4b640fe92b80788083",
+  "method": "1536 x 644 oriented gradient checks. 384 x 160 luma, motion and highlights against the tone-mapped reference. Active picture only.",
+  "overall": {
+    "frames": 11023,
+    "matched_edges": 310601442,
+    "source_edges": 314921482,
+    "matched_percent": 98.62822,
+    "mean_luma_correlation": 0.9980639,
+    "min_luma_correlation": 0.9443625,
+    "min_correlation_frame": 6916,
+    "mean_luma_difference": 3.224308,
+    "mean_extra_bright_fraction": 0.0,
+    "max_extra_bright_fraction": 0.0,
+    "max_extra_bright_frame": 0
+  },
+  "doorway": {
+    "frames": 114,
+    "matched_edges": 3833460,
+    "source_edges": 3843304,
+    "matched_percent": 99.74387,
+    "mean_luma_correlation": 0.9989971,
+    "min_luma_correlation": 0.9988711,
+    "min_correlation_frame": 9004,
+    "mean_luma_difference": 3.146649,
+    "mean_extra_bright_fraction": 0.0,
+    "max_extra_bright_fraction": 0.0,
+    "max_extra_bright_frame": 9004
+  },
+  "09100": {
+    "frames": 1,
+    "matched_edges": 33973,
+    "source_edges": 34056,
+    "matched_percent": 99.75628,
+    "mean_luma_correlation": 0.9989837,
+    "min_luma_correlation": 0.9989837,
+    "min_correlation_frame": 9100,
+    "mean_luma_difference": 3.150855,
+    "mean_extra_bright_fraction": 0.0,
+    "max_extra_bright_fraction": 0.0,
+    "max_extra_bright_frame": 9100
+  },
+  "unexpected_repeats": [],
+  "unexpected_cuts": []
+}

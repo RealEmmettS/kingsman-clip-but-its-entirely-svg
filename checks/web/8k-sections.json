@@ -1,0 +1,58 @@
+{
+  "first_encode_sha256": "d060c81f6c0ea4dd113cd2b1219d3e597fe3797e8182b58b10cd8197065781ce",
+  "web_sha256": "84bca900795d79c9efc662efd08ae47ef9453be654fd452ccfa439364a3a3f25",
+  "hevc_configuration": "SHA256:f4a3133e11f41b32e12486d39caf09d9b29095458d68928cf836a47c1b2be251",
+  "frames": 11023,
+  "redraw_csv_sha256": "e274e6f71f62a5539aeedc84bbdfe2a230ae9d7af306c4d4fe0bf911c22ef9ea",
+  "redrawn_frames_matching_initial_surfaces": 648,
+  "untouched_video_packets": 10375,
+  "matching_muxed_packets": 11023,
+  "ranges": "Zero-based frame numbers. Start is inclusive and end is exclusive.",
+  "replacements": [
+    {
+      "start": 0,
+      "end": 144,
+      "rate_kbps": 81000,
+      "maximum_kbps": 135000,
+      "drawing_sha256": "ba9b406a278ddb404acd046e25c93577e793bbcda204b1f940dbf8ee82618c65",
+      "sha256": "17145a96eefaefe0e9f4e107368f2efab73e8132587b01471a4bf2a3204d59c6",
+      "bytes": 64252810
+    },
+    {
+      "start": 144,
+      "end": 216,
+      "rate_kbps": 54000,
+      "maximum_kbps": 98000,
+      "drawing_sha256": "5e1618f922275d8c3138166dc36524041d5b3825c3750098fc7a6f651380d7e5",
+      "sha256": "cd2ba3cbf774741e02da9a7bbce430a52a5ea762cf746befba0df7612833c183",
+      "bytes": 23034779
+    },
+    {
+      "start": 2592,
+      "end": 2736,
+      "rate_kbps": 118000,
+      "maximum_kbps": 192000,
+      "drawing_sha256": "948e8a43659ccfae604a41fabdcb82100a25f171976038733658e0e7aee2346f",
+      "sha256": "51c0afd960bb6a540602ba76a67e5607f87716ac3ebb30dc9dc42130888cc49d",
+      "bytes": 77426569
+    },
+    {
+      "start": 4536,
+      "end": 4752,
+      "rate_kbps": 176000,
+      "maximum_kbps": 220000,
+      "drawing_sha256": "c180a19e3828fdfa60162b061cc36722ce549858460032719162cda502abec64",
+      "sha256": "ec4cbbbb7167095db19d18a7af8144641425411a07d8bd1cbf32cad2f72fb237",
+      "bytes": 161213323
+    },
+    {
+      "start": 8784,
+      "end": 8856,
+      "rate_kbps": 59000,
+      "maximum_kbps": 104000,
+      "drawing_sha256": "4aad5b4cbd372aeb487fc1356434094dfe730efc36db296ec4a9e06602411d0a",
+      "sha256": "bd241f755550e624780b7ace4a3d139cf9dd60e603228bc96a07c862b152b603",
+      "bytes": 18435154
+    }
+  ]
+}

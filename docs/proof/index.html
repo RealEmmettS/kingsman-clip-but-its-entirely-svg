@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; connect-src 'none'; media-src 'none'; img-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Free Bird · Inspect the SVGs</title>
+  <link rel="stylesheet" href="/proof/inspect.css">
+  <script defer src="/proof/drawings.js"></script>
+  <script defer src="/proof/inspect.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Free Bird</h1><span class="subtitle">Inspect the SVGs</span>
+    <div class="files">
+      <button id="browse" type="button">Open SVGs</button>
+      <input type="file" accept=".svg" multiple hidden id="import">
+      <button id="save" type="button">Save original <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6"/></svg></button>
+    </div>
+  </header>
+  <div id="art" aria-label="The selected SVG drawing" role="img"></div>
+  <noscript>Open the standalone SVGs directly or enable JavaScript to inspect the layers.</noscript>
+  <section id="transport" aria-label="Frame and view">
+    <div class="step">
+      <button id="prev" aria-label="Previous loaded drawing" title="Previous loaded drawing (left arrow)"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+      <select id="frame" aria-label="Choose drawing"></select>
+      <button id="next" aria-label="Next loaded drawing" title="Next loaded drawing (right arrow)"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+      <output id="timestamp"></output>
+    </div>
+    <div class="modes" role="group" aria-label="Display">
+      <button data-mode="full" aria-pressed="true">Drawing</button>
+      <button data-mode="wire" aria-pressed="false">Outlines</button>
+      <button data-mode="one" aria-pressed="false">One path</button>
+    </div>
+    <div class="zoom" role="group" aria-label="Magnification">
+      <button data-zoom="1" aria-pressed="true">1×</button>
+      <button data-zoom="2" aria-pressed="false">2×</button>
+      <button data-zoom="4" aria-pressed="false">4×</button>
+      <button data-zoom="8" aria-pressed="false">8×</button>
+    </div>
+  </section>
+  <section class="controls" aria-label="Drawing layers">
+    <div class="controlHead">
+      <label for="depth">Visible paths <output id="depthValue"></output></label>
+      <div class="presets">
+        <button id="blank">Hide paths</button>
+        <button id="tone">Tone only</button>
+        <button id="reset">Restore drawing</button>
+      </div>
+    </div>
+    <input type="range" id="depth" min="0" max="41" value="41" step="1">
+    <p id="tip">Drag left to remove the fills one at a time. At zero, only a solid rectangle remains.</p>
+  </section>
+  <section class="data">
+    <div class="record">
+      <div class="eyebrow">Selected path</div>
+      <div class="choose">
+        <select id="id" aria-label="Select path"></select>
+        <label id="swatch"><input id="color" type="color" aria-label="Change selected path color"><span id="hex"></span></label>
+        <button id="undo">Undo color</button>
+      </div>
+      <code id="snippet"></code>
+    </div>
+    <div class="record">
+      <div class="eyebrow">Read from this SVG</div>
+      <div id="metrics"></div>
+      <div class="hash"><strong id="match" role="status">Checking SHA-256…</strong> <code id="digest"></code></div>
+    </div>
+  </section>
+  <section class="guide">
+    <h2>Try it yourself</h2>
+    <p>Use the arrows to step through the loaded drawings. Frames 09099, 09100 and 09101 are consecutive. Choose <b>Outlines</b> to reveal their contours. In <b>Drawing</b>, click on the artwork to pick a path. Change its color or choose <b>One path</b> to see just that shape. Drag the picture when zoomed.</p>
+    <p>The six built-in drawings are plain SVG text. This page blocks images, video and network requests from the inspector. It draws SVG elements directly in your browser. To check other frames, use <b>Open SVGs</b> to select files from <code>Free Bird - SVG/Frames</code>. The page checks each file against the 11,023 SHA-256 hashes in the frame index. Files stay on your device. Changes are temporary. <b>Save original</b> gives you the exact unmodified SVG.</p>
+    <p>The original footage guided the automated tracing. The MP4 stores the resulting pixels and the original sound. You can <a href="/proof/check/">check your own movies</a> or read the <a id="evidence" target="_blank" rel="noopener noreferrer" href="https://github.com/RealEmmettS/kingsman-clip-but-its-entirely-svg/tree/v1.0.0/checks/rebuild">independent 4K comparison</a>.</p>
+  </section>
+  <div id="notice" role="alert" hidden></div>
+</main>
+</body>
+</html>

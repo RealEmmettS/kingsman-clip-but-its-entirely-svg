@@ -1,0 +1,14 @@
+{
+  "repository": "RealEmmettS/kingsman-clip-but-its-entirely-svg",
+  "release": "v1.0.0",
+  "file": "media/Free Bird - SVG/Playback.mp4",
+  "bytes": 760367512,
+  "sha256": "617ffb8500b22730dc1ee1b39269cbeb9a3761e8cba43a4b46cfc740cf08fbb1",
+  "assets": [
+    {
+      "name": "Playback.mp4",
+      "bytes": 760367512,
+      "sha256": "617ffb8500b22730dc1ee1b39269cbeb9a3761e8cba43a4b46cfc740cf08fbb1"
+    }
+  ]
+}

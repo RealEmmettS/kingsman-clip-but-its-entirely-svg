@@ -1,0 +1,67 @@
+{
+  "file": "media/Movies/Kingsman - Free Bird - Rotoscope 8K.mp4",
+  "bytes": 6556227651,
+  "sha256": "7becbd1fc0fb6434139e4704ad3927cc030ba333c00aeeb999277b9a4fd36d34",
+  "video": {
+    "width": 7680,
+    "height": 4320,
+    "codec_name": "hevc",
+    "codec_tag_string": "hvc1",
+    "profile": "Main 10",
+    "pix_fmt": "yuv420p10le",
+    "avg_frame_rate": "24000/1001",
+    "time_base": "1/24000",
+    "color_primaries": "bt709",
+    "color_space": "bt709",
+    "color_transfer": "bt709",
+    "color_range": "tv"
+  },
+  "frame_count": 11023,
+  "step_ticks": 1001,
+  "duration_ticks": 11034023,
+  "duration_seconds": 459.75095833333336,
+  "active_height": 3216,
+  "chapters": [
+    "Kentucky",
+    "Free Bird",
+    "Aftermath",
+    "Outside the Church"
+  ],
+  "timed_packets_sha256": {
+    "6": "702d4b565cbaf57c1f60d7ae61536ec09fd072398aaa08f0389e835d1f73be6b",
+    "2": "be6b9e53fe90db9349c321f1f7d85a74c5207bdd39109607fb0bcae969972d0d"
+  },
+  "audio": [
+    {
+      "channels": 6,
+      "rate": 48000,
+      "sha256": "52e7dff6fe32c76dc4857a60f4521623fbd4defaaccafb344fbbc7fb57526304",
+      "packets": 21551,
+      "default": true
+    },
+    {
+      "channels": 2,
+      "rate": 44100,
+      "sha256": "0375dc71d32576323f509aef209e3d379fe17aa3d84f3fa89af535981712ddee",
+      "packets": 19800,
+      "default": false
+    }
+  ],
+  "decoded_frames": 11023,
+  "audio_decoded": true,
+  "compare": {
+    "frames": 11023,
+    "method": "384 x 160 active picture, luma values on 0 to 255 scale against released 4K",
+    "mean_absolute_error": 0.28798255025880864,
+    "max_frame_mean_absolute_error": 0.4294848144054413,
+    "worst_frame_by_mean_absolute_error": 6267,
+    "min_correlation": 0.999413251876831,
+    "worst_frame_by_correlation": 3166,
+    "mean_correlation": 0.9999797571909078,
+    "max_extra_bright_fraction": 0.0,
+    "max_motion_difference": 0.18741607666015625,
+    "unexpected_repeats": [],
+    "unexpected_cuts": [],
+    "master_sha256": "760836b30f00b3179f38c770e37e4b9102461768e9401f0426e200e66ca8cb94"
+  }
+}

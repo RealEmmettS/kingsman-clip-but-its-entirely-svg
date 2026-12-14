@@ -1,0 +1,92 @@
+{
+  "repository": "RealEmmettS/kingsman-clip-but-its-entirely-svg",
+  "release": "v1.0.0",
+  "directory": "media/Free Bird - SVG/Frames",
+  "count": 11023,
+  "assets": [
+    {
+      "name": "Frames-00000-00999.zip",
+      "bytes": 654146485,
+      "sha256": "f7cce038cf0a621f6494fef6d0129117f012eb41240f2db6310a8b02932a7648",
+      "first": 0,
+      "last": 999
+    },
+    {
+      "name": "Frames-01000-01999.zip",
+      "bytes": 496281189,
+      "sha256": "6bb60a93cc66c24f51039780c819a081ef7f0ea7185cc4969bbd8ead1f0ca3f7",
+      "first": 1000,
+      "last": 1999
+    },
+    {
+      "name": "Frames-02000-02999.zip",
+      "bytes": 563283450,
+      "sha256": "bd51ea3e86511a762b9421328edf77e6930eec64ee0fc90e484d0298b9af82db",
+      "first": 2000,
+      "last": 2999
+    },
+    {
+      "name": "Frames-03000-03999.zip",
+      "bytes": 393553183,
+      "sha256": "bc85e84aa1d297477630fed3b61d4244695b7badc2406406fc4421fae265b42a",
+      "first": 3000,
+      "last": 3999
+    },
+    {
+      "name": "Frames-04000-04999.zip",
+      "bytes": 896977713,
+      "sha256": "66ab118d88d0f6dd32f04e016d5c50af9c25efcb42a6169a2b50ae73c9a0b2b5",
+      "first": 4000,
+      "last": 4999
+    },
+    {
+      "name": "Frames-05000-05999.zip",
+      "bytes": 284273969,
+      "sha256": "c3083cc0850ece294eb5c3341722426e78443cd55f64d6e90a0a9b5809548aaf",
+      "first": 5000,
+      "last": 5999
+    },
+    {
+      "name": "Frames-06000-06999.zip",
+      "bytes": 322396194,
+      "sha256": "03868006d1ce374fa53759663cbec8b232e149730c12e84606f3bb4e0feb09bd",
+      "first": 6000,
+      "last": 6999
+    },
+    {
+      "name": "Frames-07000-07999.zip",
+      "bytes": 286873542,
+      "sha256": "e3545b40355ec7a1231561842c6ed3286b042c5f0bb54046e738e6bd68c63625",
+      "first": 7000,
+      "last": 7999
+    },
+    {
+      "name": "Frames-08000-08999.zip",
+      "bytes": 649427392,
+      "sha256": "b71d4d0c05e666fb6425d14c11ef2c7c30346e9e6d5aa8d3330ffb7756ae3712",
+      "first": 8000,
+      "last": 8999
+    },
+    {
+      "name": "Frames-09000-09999.zip",
+      "bytes": 860838306,
+      "sha256": "23a2ac5c7e856ca752d6465e094593a0a5c2b84ba7375a23616a9a11f1d7b29d",
+      "first": 9000,
+      "last": 9999
+    },
+    {
+      "name": "Frames-10000-10999.zip",
+      "bytes": 670092172,
+      "sha256": "9043f48be4db9be4fc90c66da4e9df25c607ba80bb0f542b03793afbba1688c2",
+      "first": 10000,
+      "last": 10999
+    },
+    {
+      "name": "Frames-11000-11022.zip",
+      "bytes": 26398692,
+      "sha256": "769905fda3ae6516dd1f646c07661314f407ef1c7d57b2d6b0c446f1edefd971",
+      "first": 11000,
+      "last": 11022
+    }
+  ]
+}

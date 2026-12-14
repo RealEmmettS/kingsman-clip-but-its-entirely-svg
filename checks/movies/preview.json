@@ -1,0 +1,54 @@
+{
+  "file": "media/Free Bird - SVG/Playback.mp4",
+  "bytes": 760367512,
+  "sha256": "617ffb8500b22730dc1ee1b39269cbeb9a3761e8cba43a4b46cfc740cf08fbb1",
+  "video": {
+    "width": 1920,
+    "height": 804,
+    "codec_name": "h264",
+    "codec_tag_string": "avc1",
+    "profile": "High",
+    "pix_fmt": "yuv420p",
+    "avg_frame_rate": "24000/1001",
+    "time_base": "1/24000",
+    "color_primaries": "bt709",
+    "color_space": "bt709",
+    "color_transfer": "bt709",
+    "color_range": "tv"
+  },
+  "frame_count": 11023,
+  "step_ticks": 1001,
+  "duration_ticks": 11034023,
+  "duration_seconds": 459.75095833333336,
+  "active_height": 804,
+  "chapters": [],
+  "timed_packets_sha256": {
+    "2": "be6b9e53fe90db9349c321f1f7d85a74c5207bdd39109607fb0bcae969972d0d"
+  },
+  "audio": [
+    {
+      "channels": 2,
+      "rate": 44100,
+      "sha256": "0375dc71d32576323f509aef209e3d379fe17aa3d84f3fa89af535981712ddee",
+      "packets": 19800,
+      "default": true
+    }
+  ],
+  "decoded_frames": 11023,
+  "audio_decoded": true,
+  "compare": {
+    "frames": 11023,
+    "method": "384 x 160 active picture, luma values on 0 to 255 scale against released 4K",
+    "mean_absolute_error": 0.2752263850069388,
+    "max_frame_mean_absolute_error": 0.68039870262146,
+    "worst_frame_by_mean_absolute_error": 4564,
+    "min_correlation": 0.9997931718826294,
+    "worst_frame_by_correlation": 6916,
+    "mean_correlation": 0.9999679609272059,
+    "max_extra_bright_fraction": 0.0,
+    "max_motion_difference": 0.2971271574497223,
+    "unexpected_repeats": [],
+    "unexpected_cuts": [],
+    "master_sha256": "760836b30f00b3179f38c770e37e4b9102461768e9401f0426e200e66ca8cb94"
+  }
+}

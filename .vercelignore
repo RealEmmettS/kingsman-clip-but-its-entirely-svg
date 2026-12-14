@@ -1,0 +1,10 @@
+media/
+work/
+build/
+checks/
+scripts/
+render/
+tests/
+.git/
+*.mp4
+*.m4a

@@ -1,0 +1,9 @@
+Original AAC packet payloads verified with SHA-256
+
+5.1     52e7dff6fe32c76dc4857a60f4521623fbd4defaaccafb344fbbc7fb57526304
+Stereo  0375dc71d32576323f509aef209e3d379fe17aa3d84f3fa89af535981712ddee
+
+Both tracks match the supplied source, the separate M4A files and the
+full-size movies. The player preview carries the same stereo track.
+In the complete project, checks/sound.json also records the configuration,
+timestamps, duration, byte count and content digest of the packet sequence.

@@ -1,0 +1,47 @@
+{
+  "file": "media/Movies/Kingsman - Free Bird - Rotoscope 4K.mp4",
+  "movie_sha256": "760836b30f00b3179f38c770e37e4b9102461768e9401f0426e200e66ca8cb94",
+  "reference_sha256": "0ad8b210955da9e748a0f7ab1a20eac80baab79961fc0a4b640fe92b80788083",
+  "method": "1536 x 644 oriented gradient checks. 384 x 160 luma, motion and highlights against the tone-mapped reference. Active picture only.",
+  "overall": {
+    "frames": 11023,
+    "matched_edges": 310480824,
+    "source_edges": 314921482,
+    "matched_percent": 98.58992,
+    "mean_luma_correlation": 0.9980358,
+    "min_luma_correlation": 0.9438809,
+    "min_correlation_frame": 6916,
+    "mean_luma_difference": 3.282942,
+    "mean_extra_bright_fraction": 0.0,
+    "max_extra_bright_fraction": 0.0,
+    "max_extra_bright_frame": 0
+  },
+  "doorway": {
+    "frames": 114,
+    "matched_edges": 3832590,
+    "source_edges": 3843304,
+    "matched_percent": 99.72123,
+    "mean_luma_correlation": 0.9989927,
+    "min_luma_correlation": 0.9988601,
+    "min_correlation_frame": 9004,
+    "mean_luma_difference": 3.206729,
+    "mean_extra_bright_fraction": 0.0,
+    "max_extra_bright_fraction": 0.0,
+    "max_extra_bright_frame": 9004
+  },
+  "09100": {
+    "frames": 1,
+    "matched_edges": 33969,
+    "source_edges": 34056,
+    "matched_percent": 99.74454,
+    "mean_luma_correlation": 0.9989793,
+    "min_luma_correlation": 0.9989793,
+    "min_correlation_frame": 9100,
+    "mean_luma_difference": 3.202044,
+    "mean_extra_bright_fraction": 0.0,
+    "max_extra_bright_fraction": 0.0,
+    "max_extra_bright_frame": 9100
+  },
+  "unexpected_repeats": [],
+  "unexpected_cuts": []
+}

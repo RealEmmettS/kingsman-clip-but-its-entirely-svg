@@ -1,0 +1,99 @@
+{
+  "frame": 9100,
+  "example_sha256": "261bd3a7df8d371b83b0dc820264fea5cc09ac4b0ee10c2b21abf0069f4b5ec7",
+  "svg_sha256": "e731c073a1645a7afee8e8e9bcd11cd42dd98944f498a9ce771105b8b6d09dbb",
+  "method": "Left half of the supplied s24.jpg as the reference. Right half as the early test. Each picture is measured at 770 by 322. Decoded movies are converted from limited BT.709 to RGB at full size before Lanczos resizing. Mean absolute luma error uses 0.2126 R + 0.7152 G + 0.0722 B on RGB codes from 0 to 255. The three rectangles exclude the right and bottom boundaries. These local measurements only describe the selected paint areas.",
+  "boxes_xyxy": [
+    [
+      28,
+      9,
+      143,
+      261
+    ],
+    [
+      355,
+      15,
+      453,
+      238
+    ],
+    [
+      486,
+      106,
+      621,
+      181
+    ]
+  ],
+  "pixels": 60959,
+  "reference": {
+    "mean_luma": 231.11215,
+    "mean_absolute_luma_error": 0.0,
+    "mean_absolute_channel_error": 0.0
+  },
+  "early_test": {
+    "mean_luma": 243.21978,
+    "mean_absolute_luma_error": 13.01962,
+    "mean_absolute_channel_error": 17.9754
+  },
+  "uncompressed": {
+    "4k": {
+      "mean_luma": 229.57095,
+      "mean_absolute_luma_error": 2.17393,
+      "mean_absolute_channel_error": 3.41679,
+      "bgra_sha256": "189984b287283b039ef686c47482820cb9981db6367b6caf93a9df1336e2b94f"
+    },
+    "8k": {
+      "mean_luma": 229.57862,
+      "mean_absolute_luma_error": 2.16219,
+      "mean_absolute_channel_error": 3.40908,
+      "bgra_sha256": "d5cdf4acfd8d6ffe0bab85dbbb03dfada44cd986a7c132f1152c0dc85be943ce"
+    },
+    "16k": {
+      "mean_luma": 229.58725,
+      "mean_absolute_luma_error": 2.1571,
+      "mean_absolute_channel_error": 3.40555,
+      "bgra_sha256": "b8aaf9d074821f67e52c8181ea5adce06b51dc8d9e1f796a5fbd9f03022fece3"
+    }
+  },
+  "decoded": {
+    "4k": {
+      "mean_luma": 229.5963,
+      "mean_absolute_luma_error": 2.13144,
+      "mean_absolute_channel_error": 3.43459
+    },
+    "8k": {
+      "mean_luma": 229.59281,
+      "mean_absolute_luma_error": 2.15591,
+      "mean_absolute_channel_error": 3.40088
+    },
+    "16k": {
+      "mean_luma": 229.60043,
+      "mean_absolute_luma_error": 2.15496,
+      "mean_absolute_channel_error": 3.40178
+    },
+    "4k-portrait": {
+      "mean_luma": 229.62035,
+      "mean_absolute_luma_error": 2.1529,
+      "mean_absolute_channel_error": 3.44885
+    },
+    "8k-portrait": {
+      "mean_luma": 229.59997,
+      "mean_absolute_luma_error": 2.16074,
+      "mean_absolute_channel_error": 3.39222
+    },
+    "web-4k": {
+      "mean_luma": 229.59633,
+      "mean_absolute_luma_error": 2.13055,
+      "mean_absolute_channel_error": 3.43873
+    },
+    "web-8k": {
+      "mean_luma": 229.60067,
+      "mean_absolute_luma_error": 2.15798,
+      "mean_absolute_channel_error": 3.39133
+    },
+    "preview": {
+      "mean_luma": 229.64199,
+      "mean_absolute_luma_error": 2.11437,
+      "mean_absolute_channel_error": 3.40788
+    }
+  }
+}

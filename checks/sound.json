@@ -1,0 +1,20 @@
+{
+  "reference_sha256": "0ad8b210955da9e748a0f7ab1a20eac80baab79961fc0a4b640fe92b80788083",
+  "method": "For each track, concatenate big-endian signed 64-bit PTS and DTS, unsigned 32-bit duration and size, and the 32-byte SHA-256 of each AAC packet in sequence. Hash this sequence with SHA-256.",
+  "tracks": {
+    "6": {
+      "packets": 21551,
+      "time_base": "1/48000",
+      "duration_samples": 22068224,
+      "decoder_config_sha256": "44808eef969e26393ecec81dd8b1c16d33f73313f23aa497c1278344c7506fa3",
+      "timed_packets_sha256": "702d4b565cbaf57c1f60d7ae61536ec09fd072398aaa08f0389e835d1f73be6b"
+    },
+    "2": {
+      "packets": 19800,
+      "time_base": "1/44100",
+      "duration_samples": 20275200,
+      "decoder_config_sha256": "ba3d722a88cacce18f22962612eda4d50e7a61cd9b7db60694043efed2a61448",
+      "timed_packets_sha256": "be6b9e53fe90db9349c321f1f7d85a74c5207bdd39109607fb0bcae969972d0d"
+    }
+  }
+}

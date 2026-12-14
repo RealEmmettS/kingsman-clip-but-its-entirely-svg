@@ -1,0 +1,45 @@
+{
+  "frames": 11023,
+  "format": "BGRA, 8 bits per channel, alpha 255, top to bottom, no row padding",
+  "area": "Active picture only, before video conversion, letterbox or portrait background",
+  "profiles": {
+    "4k": {
+      "pixels": [
+        3840,
+        1608
+      ],
+      "matching_passes": 4
+    },
+    "8k": {
+      "pixels": [
+        7680,
+        3216
+      ],
+      "matching_passes": 2
+    },
+    "16k": {
+      "pixels": [
+        15360,
+        6432
+      ],
+      "matching_passes": 2
+    },
+    "4k-portrait": {
+      "pixels": [
+        2160,
+        904
+      ],
+      "matching_passes": 2
+    },
+    "8k-portrait": {
+      "pixels": [
+        4320,
+        1808
+      ],
+      "matching_passes": 2
+    }
+  },
+  "total_frames_painted": 132276,
+  "different_surfaces": 0,
+  "sha256": "0ce22a318575322a16b18b5cdd64050883871a8fe424eed15886ec412ec52422"
+}

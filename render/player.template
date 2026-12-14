@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="100%" style="background:#08090c;overflow:hidden;outline:none" id="root" tabindex="0">
+<title>Free Bird · Kingsman · SVG player</title>
+<desc>Press Space or click to play. Use the left and right arrows to examine individual frames. The number keys 1 to 4 jump to chapters. Press D for the doorway close-up. Press F to toggle full screen and V to switch between smooth playback and the live vector sequence.</desc>
+<style>
+text{font:500 13px -apple-system,BlinkMacSystemFont,Arial,sans-serif;fill:#f8f3e7;user-select:none;pointer-events:none}
+.btn{cursor:pointer;outline:none;color:#f7f2e7}.btn:hover,.btn:focus-visible{color:#efbf78}.btn path,.btn rect,.btn circle{pointer-events:none}
+.btn .hit{pointer-events:all;fill:transparent}.mono{font:12px ui-monospace,Menlo,monospace;letter-spacing:.6px}
+#ui{transition:opacity .18s}#root.clean #ui{opacity:0;pointer-events:none}#root.clean{cursor:none}
+#scrub{cursor:pointer;touch-action:none}#scrub:hover #thumb{r:7}
+</style>
+<defs><linearGradient id="fade" x2="0" y2="1"><stop offset="0" stop-color="#040508" stop-opacity="0"/><stop offset="1" stop-color="#040508" stop-opacity=".84"/></linearGradient></defs>
+<svg id="scene" width="100%" height="100%" viewBox="0 0 3840 1608" preserveAspectRatio="xMidYMid meet">
+<svg id="poster" width="3840" height="1608" viewBox="0 0 6144 2576" preserveAspectRatio="none" fill-rule="evenodd">__POSTER__</svg>
+<g id="frames"/>
+</svg>
+<foreignObject x="0" y="0" width="100%" height="100%" id="movie" style="opacity:0;pointer-events:none"><video xmlns="http://www.w3.org/1999/xhtml" style="display:block;width:100%;height:100%;object-fit:contain;background:#08090c" playsinline="playsinline" preload="auto" src="Playback.mp4" id="sound"></video></foreignObject>
+<rect id="toggle" width="100%" height="100%" fill="transparent"/>
+<g id="ui">
+<rect id="shade" y="-60" height="143" fill="url(#fade)" pointer-events="none"/>
+<g id="scrub" role="slider" aria-label="Frame" aria-valuemin="0" aria-valuemax="11022" tabindex="0">
+<rect id="rail" y="-14" height="30" fill="transparent"/>
+<rect id="under" height="3" y="-1.5" fill="#ffffff" opacity=".28"/>
+<rect id="track" height="3" y="-1.5" fill="#eebb74" width="0"/>
+<g id="marks" fill="#f4f1e7"/>
+<circle id="thumb" r="4.5" fill="#f9ebcc"/>
+</g>
+<g transform="translate(0,35)">
+<g class="btn" id="play" role="button" aria-label="Play or pause" tabindex="0" transform="translate(12,0)">
+<title>Play or pause (Space)</title><rect class="hit" x="-20" y="-20" width="40" height="40"/><path id="playIcon" fill="currentColor" d="M-7-10L10 0-7 10Z"/>
+</g>
+<g class="btn" id="prev" role="button" aria-label="Previous frame" tabindex="0" transform="translate(57,0)">
+<title>Previous frame (←)</title><rect class="hit" x="-18" y="-20" width="36" height="40"/><path fill="currentColor" d="M-8-7h2v14h-2zM7-7L-4 0 7 7z"/>
+</g>
+<g class="btn" id="next" role="button" aria-label="Next frame" tabindex="0" transform="translate(93,0)">
+<title>Next frame (→)</title><rect class="hit" x="-18" y="-20" width="36" height="40"/><path fill="currentColor" d="M6-7h2v14h-2zM-7-7L4 0-7 7z"/>
+</g>
+<text id="time" x="127" y="5" class="mono">0:00 / 7:40</text>
+<text id="chapter" x="255" y="5" style="font-size:13px;fill:#e7d4b7">Kentucky</text>
+<g id="right">
+<g id="mode" class="btn" role="button" aria-label="Toggle smooth playback or live vector frames" tabindex="0" transform="translate(-300 0)">
+<title>V · Toggle the smooth render and live SVG playback. Pausing displays the vector frame in either mode.</title>
+<rect class="hit" x="-53" y="-18" width="116" height="36"/><circle cx="-38" cy="0" r="3" fill="#eebb74"/><text id="modeName" x="-27" y="5" style="fill:#ecd1a6;font-weight:600;font-size:13px;">Smooth</text>
+</g>
+<text id="number" x="-105" y="5" text-anchor="end" class="mono" style="fill:#d1d1d1">00000 / 11022</text>
+<g class="btn" id="mute" role="button" aria-label="Mute or unmute" tabindex="0" transform="translate(-61,0)">
+<title>Toggle sound (M)</title><rect class="hit" x="-22" y="-20" width="44" height="40"/><path fill="currentColor" d="M-11-4H-7L-1-9V9L-7 4H-11Z"/><path id="waves" d="M3-4Q8 0 3 4M6-8Q15 0 6 8" fill="none" stroke="currentColor" stroke-width="1.8"/>
+</g>
+<g class="btn" id="size" role="button" aria-label="Full screen" tabindex="0" transform="translate(-12,0)">
+<title>Full screen (F)</title><rect class="hit" x="-20" y="-20" width="40" height="40"/><path fill="none" stroke="currentColor" stroke-width="1.8" d="M-9-3V-8H-4M4-8H9V-3M9 3V8H4M-4 8H-9V3"/>
+</g></g></g></g>
+<g id="status" display="none"><rect x="-252" y="-25" width="504" height="50" rx="7" fill="#090b0f" fill-opacity=".9"/><text id="message" text-anchor="middle" y="4">Loading</text></g>
+<script><![CDATA[
+'use strict';
+const $=id=>document.getElementById(id), $set=(id,k,v)=>$(id).setAttribute(k,v), NS='http://www.w3.org/2000/svg';
+const fps=24000/1001, n=11023, clipLength=n/fps, A=$('sound'), root=$('root');
+const chapters=[[0,'Kentucky'],[2550,'Free Bird'],[7765,'Aftermath'],[8766,'Outside the church']];
+const clamp=f=>Math.max(0,Math.min(n-1,f)), num=k=>String(k).padStart(5,'0'), path=k=>'Frames/'+num(k)+'.svg';
+let live=false,canWatch=true;let current=-1,wanted=0,bar=0,active=null,started=false,drag=false,resume=false,hide,raf=0,msgTimer=0;
+const pool=new Map();
+function message(t,ms=2200){clearTimeout(msgTimer);$('message').textContent=t;$set('status','display','inline');msgTimer=setTimeout(()=>$set('status','display','none'),ms)}
+function size(){
+ const w=innerWidth,h=innerHeight,scale=Math.max(.54,Math.min(w/450,Math.min(1.4,Math.max(.96,w/1650)))),pad=Math.min(42,w*.036);
+ bar=(w-2*pad)/scale;
+ $set('ui','transform','translate('+pad+' '+(h-66*scale)+') scale('+scale+')');
+ $set('right','transform','translate('+bar+' 0)');
+ $set('shade','width',w/scale+4);$set('shade','x',-pad/scale-2);
+ $set('chapter','display',bar<825?'none':'inline');$set('number','display',bar<635?'none':'inline');
+ $set('mode','transform','translate('+(bar<635?-145:-300)+' 0)');
+ $set('mode','display',bar<430?'none':'inline');
+ $set('status','transform','translate('+w/2+' '+h/2+') scale('+Math.min(1,w/512)+')');
+ $set('under','width',bar);$set('rail','width',bar);
+ $('marks').replaceChildren(...chapters.slice(1).map(([id])=>{const m=document.createElementNS(NS,'rect');m.setAttribute('x',id/(n-1)*bar-1);m.setAttribute('y',-3.5);m.setAttribute('height',7);m.setAttribute('width',2);return m}));
+ display(wanted);
+}
+function display(f){
+ const mark=bar*f/(n-1), t=Math.floor(f/fps);
+ $set('track','width',mark);$set('thumb','cx',mark);$set('scrub','aria-valuenow',f);
+ $('time').textContent=Math.floor(t/60)+':'+String(t%60).padStart(2,'0')+' / 7:40';
+ $('number').textContent=num(f)+' / 11022';
+ $('chapter').textContent=chapters.filter(([k])=>k<=f).pop()[1];
+}
+function present(t){
+ if(!started||!t||!t.loaded||(!A.paused&&!live))return;
+ if(active===t){current=t.id;return}
+ if(active)active.el.style.visibility='hidden';
+ t.el.style.visibility='visible';active=t;current=t.id;
+ $('poster').style.display='none';
+}
+function load(id){
+ if(id<0||id>=n||pool.has(id))return;
+ const el=document.createElementNS(NS,'image');
+ const rec={el,id,loaded:false};pool.set(id,rec);
+ el.style.visibility='hidden';el.setAttribute('width','3840');el.setAttribute('height','1608');
+ el.onload=()=>{rec.loaded=true;if(pool.get(id)!==rec)return;
+   if(id===wanted||(!A.paused&&live&&id<wanted&&id>current))present(rec)};
+ el.onerror=()=>{if(id===wanted)message('Keep the Frames folder beside this SVG. Unzip the whole folder first.',5000)};
+ el.setAttribute('href',path(id));$('frames').appendChild(el);
+}
+function draw(frame){
+ wanted=clamp(frame);display(wanted);
+ for(const [i,rec] of pool)if(rec!==active&&(i<wanted-2||i>wanted+9)){rec.el.remove();pool.delete(i)}
+ load(wanted);
+ let t=pool.get(wanted);
+ if(!A.paused&&(!t||!t.loaded))for(let q=1;q<=2;q++){let p=pool.get(wanted-q);if(p&&p.loaded&&p.id>current){t=p;break}}
+ present(t);
+ if(!drag&&live&&!A.paused){
+   const ahead=active&&wanted-active.id>2?0:2;
+   for(let i=1;i<=ahead;i++)load(wanted+i)
+ }
+}
+function surfaces(){
+ const inMovie=(!A.paused&&!live);
+ $('movie').style.opacity=inMovie?'1':'0';
+ $('scene').style.visibility=inMovie?'hidden':'visible';
+ if(inMovie){for(let r of pool.values())r.el.remove();pool.clear();active=null}
+}
+function mode(){
+ if(!canWatch){message('Playing live SVG frames with the stereo track.');return}
+ live=!live;$('modeName').textContent=live?'Live SVG':'Smooth';surfaces();show();
+ if(live||A.paused)draw(wanted);
+ message(live?'Live SVG  ·  drawing individual vector frames':'Smooth  ·  playing the rendered frames',1500)
+}
+function tick(){
+ if(A.paused)return;
+ const f=clamp(Math.floor(A.currentTime*fps+.0001));if(live){
+   if(f!==wanted||current!==f)draw(f)
+ }else if(f!==wanted||current!==f){wanted=f;current=f;display(f)}
+ raf=requestAnimationFrame(tick);
+}
+function show(){
+ root.classList.remove('clean');clearTimeout(hide);if(!A.paused&&!drag)hide=setTimeout(()=>root.classList.add('clean'),1480);
+}
+function jump(f){started=true;wanted=clamp(Math.round(f));A.currentTime=(wanted+.01)/fps;if(A.paused||live)draw(wanted);else display(wanted);show()}
+function step(d){let k=wanted;A.pause();jump(k+d)}
+function toggle(){
+ if(!A.paused){A.pause();return}
+ if(A.ended||wanted>=n-1)jump(0);
+ started=true;if(live)draw(wanted);A.play().catch(()=>message('Open the extracted folder in Chrome or Safari to play with sound.',4800))
+}
+function mute(){A.muted=!A.muted;$set('waves','d',A.muted?'M3-4L11 4M11-4L3 4':'M3-4Q8 0 3 4M6-8Q15 0 6 8')}
+async function full(){
+ try{if(document.fullscreenElement)await document.exitFullscreen();else await root.requestFullscreen()}
+ catch(e){message('Use your browser’s full screen command.')}
+}
+function button(id,fn){const e=$(id);e.onclick=fn;e.onkeydown=ev=>{if(ev.key==='Enter'){ev.preventDefault();fn()}}}
+button('mode',mode);button('play',toggle);button('prev',()=>step(-1));button('next',()=>step(1));button('size',full);button('mute',mute);
+$('toggle').onclick=toggle;
+A.onplay=()=>{surfaces();$set('playIcon','d','M-7-9h5v18h-5zM2-9h5v18H2z');show();cancelAnimationFrame(raf);tick()};
+A.onpause=()=>{surfaces();if(!drag)draw(A.ended?n-1:clamp(Math.floor(A.currentTime*fps+.0001)));$set('playIcon','d','M-7-10L10 0-7 10Z');cancelAnimationFrame(raf);show()};
+A.onended=()=>{draw(n-1);show()};
+A.onerror=()=>{if(canWatch){canWatch=false;live=true;A.src='Stereo.m4a';$('modeName').textContent='Live SVG';surfaces();draw(wanted)}else message('Keep Stereo.m4a in the same folder as this SVG.',5000)};
+function scrub(e){let b=$('rail').getBoundingClientRect();jump((e.clientX-b.left)/b.width*(n-1))}
+$('scrub').onpointerdown=e=>{drag=true;resume=!A.paused;A.pause();$('scrub').setPointerCapture(e.pointerId);scrub(e)};
+$('scrub').onpointermove=e=>{if(drag)scrub(e)};
+$('scrub').onpointercancel=$('scrub').onpointerup=e=>{if(!drag)return;drag=false;scrub(e);if(resume)toggle()};
+document.addEventListener('keydown',e=>{
+ if(e.altKey||e.metaKey||e.ctrlKey)return;
+ const c=e.key.toLowerCase();if(c===' '||c==='k')toggle();else if(c==='arrowleft'||c===',')step(e.shiftKey?-24:-1);
+ else if(c==='arrowright'||c==='.')step(e.shiftKey?24:1);else if(c==='v')mode();else if(c==='f')full();else if(c==='m')mute();
+ else if(c==='d'){A.pause();jump(9100)}else if(c==='home')jump(0);else if(c==='end'){A.pause();jump(n-1)}
+ else if(/^[1-4]$/.test(c))jump(chapters[+c-1][0]);else return;
+ show();e.preventDefault()
+});
+addEventListener('resize',size);addEventListener('pointermove',show);
+size();draw(0);
+]]></script>
+</svg>

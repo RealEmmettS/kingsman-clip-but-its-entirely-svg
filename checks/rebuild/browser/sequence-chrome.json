@@ -1,0 +1,152 @@
+[
+  {
+    "file": "09088.svg",
+    "time": 0.08341666666666667,
+    "match": true,
+    "png_sha256": "c09743595d942b33a55bb195198a3a9a82791af3ea142cbf75c7191d329728b0"
+  },
+  {
+    "file": "09089.svg",
+    "time": 0.25025,
+    "match": true,
+    "png_sha256": "426a27f048a7ce0d305289aef4db6e2e4b58c5e5d4ae2d1a926fa6740e33d5db"
+  },
+  {
+    "file": "09090.svg",
+    "time": 0.41708333333333336,
+    "match": true,
+    "png_sha256": "8a9df8d3905e60065bb780cb848314c0ed9cd7ef5c7a485b48185a136e64e9e1"
+  },
+  {
+    "file": "09091.svg",
+    "time": 0.5839166666666666,
+    "match": true,
+    "png_sha256": "91306a10ecf41610a78ea175ad0cf45f5141e5c1018fd00b4a86c329d1fcba1f"
+  },
+  {
+    "file": "09092.svg",
+    "time": 0.75075,
+    "match": true,
+    "png_sha256": "0de7632ca1ce6a3d0fc12ca4f8cac64f1a50f43c98a5728f847a3e5166f7870a"
+  },
+  {
+    "file": "09093.svg",
+    "time": 0.9175833333333333,
+    "match": true,
+    "png_sha256": "9d43d8955c6e32d78583a2b47f6e48a2bbfae26e73b518433db2c90ba5a52366"
+  },
+  {
+    "file": "09094.svg",
+    "time": 1.0844166666666666,
+    "match": true,
+    "png_sha256": "adaa9728dedef940b9c26543c6d21b81494feb54fb30393bda70fd2321b2fdda"
+  },
+  {
+    "file": "09095.svg",
+    "time": 1.25125,
+    "match": true,
+    "png_sha256": "4b9d99bfccd98bdf7c02a62b4e747a12dee5c0d336662a499aebb011b595a101"
+  },
+  {
+    "file": "09096.svg",
+    "time": 1.4180833333333334,
+    "match": true,
+    "png_sha256": "bad4ede97f1d9e65bd99d5eb33ff0c99c93255e93973397b065993f6ed190629"
+  },
+  {
+    "file": "09097.svg",
+    "time": 1.5849166666666668,
+    "match": true,
+    "png_sha256": "2b4dd0f59d840657052372c8b310b6d787a8b2b2e62329a8273b8032cfe98cef"
+  },
+  {
+    "file": "09098.svg",
+    "time": 1.75175,
+    "match": true,
+    "png_sha256": "964e3b05cb7f900095778d1d775cdfda2e5fb16adea5990886977b90bb4d7f34"
+  },
+  {
+    "file": "09099.svg",
+    "time": 1.9185833333333333,
+    "match": true,
+    "png_sha256": "8d9c38851ea260513c12505455e1ba1c815c7f28168a6d52ab2efdd20cf883dd"
+  },
+  {
+    "file": "09100.svg",
+    "time": 2.0854166666666667,
+    "match": true,
+    "png_sha256": "19417d0870de39968a9b85e65d72a731f34d3cd9d48fa90eb8a637d5755c03b3"
+  },
+  {
+    "file": "09101.svg",
+    "time": 2.25225,
+    "match": true,
+    "png_sha256": "53f56930d384c59c0e55cb0e9f9fe83ddae3904a4f7d106f5b39441b1819bcb3"
+  },
+  {
+    "file": "09102.svg",
+    "time": 2.4190833333333335,
+    "match": true,
+    "png_sha256": "817d4ff4bf045a85c826061b7b2c90c4a3f1b04363290accba3b70cfb98d14a4"
+  },
+  {
+    "file": "09103.svg",
+    "time": 2.585916666666667,
+    "match": true,
+    "png_sha256": "944a872f41a69db094ec7e6b067985302188d5aa6bf1ecaefdf2c67b149ecb47"
+  },
+  {
+    "file": "09104.svg",
+    "time": 2.75275,
+    "match": true,
+    "png_sha256": "f450788db3aaa7e34cc22f9c84f86940c94178aa6aae3d547317e567256906e1"
+  },
+  {
+    "file": "09105.svg",
+    "time": 2.919583333333333,
+    "match": true,
+    "png_sha256": "8b61784e5dbd28964af592fc510069903445f252f852ddc9e444a7003f04cf8a"
+  },
+  {
+    "file": "09106.svg",
+    "time": 3.0864166666666666,
+    "match": true,
+    "png_sha256": "3a4e5f0b278717d8973c74b980d6fbd8426fee40b01a75a0dfd4fefdc5283931"
+  },
+  {
+    "file": "09107.svg",
+    "time": 3.25325,
+    "match": true,
+    "png_sha256": "5fc5707b1e4457f4be9d8d09c41bec38dda982cbc5b8e8313956b498c047b498"
+  },
+  {
+    "file": "09108.svg",
+    "time": 3.4200833333333334,
+    "match": true,
+    "png_sha256": "d4b28a0b33236332268c12c4530fc0be8e56d8959bc80a78522be742e76042db"
+  },
+  {
+    "file": "09109.svg",
+    "time": 3.5869166666666668,
+    "match": true,
+    "png_sha256": "e3c559c14b3d4d6bb07853a31962dbf2064de00d1956eee7ec488ed65c0b9e38"
+  },
+  {
+    "file": "09110.svg",
+    "time": 3.75375,
+    "match": true,
+    "png_sha256": "babba637a2368832a675155e78bf58e09d59d66f9a3daf2f222cdc619c6379b5"
+  },
+  {
+    "file": "09111.svg",
+    "time": 3.9205833333333335,
+    "match": true,
+    "png_sha256": "a81c90e763aa8c47353a27678db01f9e183d6c6d94b9940fc2779883307f6e99"
+  },
+  {
+    "file": "09088.svg",
+    "time": 4.087416666666667,
+    "match": true,
+    "png_sha256": "c09743595d942b33a55bb195198a3a9a82791af3ea142cbf75c7191d329728b0"
+  }
+]

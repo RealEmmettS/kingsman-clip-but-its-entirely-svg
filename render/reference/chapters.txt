@@ -1,0 +1,23 @@
+;FFMETADATA1
+title=Kingsman: The Secret Service — Free Bird Church Scene
+comment=The church sequence, from the Kentucky establishing shot through the last exterior shot. The main scene is from a 2160p HDR source with 5.1 surround. The closing material uses HD and SD sources with stereo sound.
+[CHAPTER]
+TIMEBASE=1/24000
+START=0
+END=2552550
+title=Kentucky
+[CHAPTER]
+TIMEBASE=1/24000
+START=2552550
+END=7772765
+title=Free Bird
+[CHAPTER]
+TIMEBASE=1/24000
+START=7772765
+END=8774766
+title=Aftermath
+[CHAPTER]
+TIMEBASE=1/24000
+START=8774766
+END=11034023
+title=Outside the Church

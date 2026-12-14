@@ -1,0 +1,29 @@
+{
+  "repository": "RealEmmettS/kingsman-clip-but-its-entirely-svg",
+  "release": "v1.0.0",
+  "file": "media/Movies/Kingsman - Free Bird - Rotoscope 4K.mp4",
+  "bytes": 2695589909,
+  "sha256": "760836b30f00b3179f38c770e37e4b9102461768e9401f0426e200e66ca8cb94",
+  "assets": [
+    {
+      "name": "Free-Bird-4K.mp4.part001",
+      "bytes": 805306368,
+      "sha256": "e1f538f6da43b4f3511c802bbd9bb7a5d7ac78683ac135bd5c865a6ac4a97c32"
+    },
+    {
+      "name": "Free-Bird-4K.mp4.part002",
+      "bytes": 805306368,
+      "sha256": "6a48b89ce8d085ef3de0733f84466e7a7fe06acf2af82daa4b6fd4e2ef7a7553"
+    },
+    {
+      "name": "Free-Bird-4K.mp4.part003",
+      "bytes": 805306368,
+      "sha256": "f239085a2b66e820aba3cb64136d5019160ed7d608d2d9d664a4d6005d8450f0"
+    },
+    {
+      "name": "Free-Bird-4K.mp4.part004",
+      "bytes": 279670805,
+      "sha256": "17e36996ddac34b253cf4aafa51bd06bbaa4a673f1e697cad4531f7f2e131b93"
+    }
+  ]
+}

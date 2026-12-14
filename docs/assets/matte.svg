@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2160" height="3840" viewBox="0 0 2160 3840">
+  <defs>
+    <radialGradient id="light" cx="50%" cy="49%" r="56%" gradientTransform="translate(-.4 0) scale(1.8 1)">
+      <stop stop-color="#574633"/>
+      <stop offset=".38" stop-color="#28221c"/>
+      <stop offset=".8" stop-color="#100f0f"/>
+      <stop offset="1" stop-color="#090909"/>
+    </radialGradient>
+  </defs>
+  <rect width="2160" height="3840" fill="url(#light)"/>
+</svg>

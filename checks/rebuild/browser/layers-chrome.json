@@ -1,0 +1,56 @@
+[
+  {
+    "seconds": 1,
+    "label": "finished",
+    "visible_paths": 41,
+    "screenshot_sha256": "57806e25b3578111edd09d703090e1659cd6dcd4c88981e841ece49b116f5ccd"
+  },
+  {
+    "seconds": 3,
+    "label": "outlines",
+    "visible_paths": 41,
+    "screenshot_sha256": "a66a7b9834dd737f70e5da6e9ec45f742396853d6e13ae744b519bbadf728aeb"
+  },
+  {
+    "seconds": 5,
+    "label": "background",
+    "visible_paths": 0,
+    "screenshot_sha256": "c74476788a84c16ab8b942c05af313fa415e9f505cf57d95432519e46c266ec6"
+  },
+  {
+    "seconds": 7,
+    "label": "first-shapes",
+    "visible_paths": 7,
+    "screenshot_sha256": "594912761b928eb556476d2a7d1b02979402cd53cc44b40cda90cf3fbb7cbf60"
+  },
+  {
+    "seconds": 9.9,
+    "label": "tone",
+    "visible_paths": 19,
+    "screenshot_sha256": "e2f100bebc3eb0e6285c066ed9efd402eff838a69847f659e89b267a93e937ad"
+  },
+  {
+    "seconds": 13.6,
+    "label": "tints",
+    "visible_paths": 37,
+    "screenshot_sha256": "856b83b48c7ddeea841c093cbf8fe73c31c337f1c11d632ef7bb7b0a6dc3868d"
+  },
+  {
+    "seconds": 15.4,
+    "label": "refined",
+    "visible_paths": 41,
+    "screenshot_sha256": "26cf0686bea8fd59cce62f72a4625c27e1d0a161442c8ac3cdc5113a55802922"
+  },
+  {
+    "seconds": 17,
+    "label": "final",
+    "visible_paths": 41,
+    "screenshot_sha256": "57c3eab9ebbd8d247067e44aa095170539e8663a2efe7c8a3a73d20dcffd01a3"
+  },
+  {
+    "seconds": 21,
+    "label": "loop",
+    "visible_paths": 41,
+    "screenshot_sha256": "a66a7b9834dd737f70e5da6e9ec45f742396853d6e13ae744b519bbadf728aeb"
+  }
+]
