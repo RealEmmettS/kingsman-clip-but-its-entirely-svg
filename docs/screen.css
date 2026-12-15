@@ -60,7 +60,9 @@ h1 { font-style: italic; font-size: clamp(2.35rem,5.8dvh,4.35rem); letter-spacin
   [data-layout=portrait] #stage { width: min(100cqw, 56.25cqh); aspect-ratio: 9/16; }
 }
 #film,#screen,#cover { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
-#film,#cover img { object-fit: contain; }
+/* The landscape masters are 16:9 with encoded black bars; fill the active picture window. */
+#film { object-fit: cover; }
+#cover img { object-fit: contain; }
 #cover { background: #0b0a0a; display: grid; place-items: center; pointer-events: none; }
 #cover img { display: block; width: 100%; height: 100%; min-height: 0; }
 [data-layout=portrait] #cover { background: #111 url('assets/matte.svg') center/cover; }
