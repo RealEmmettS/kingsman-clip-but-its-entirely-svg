@@ -37,7 +37,7 @@ function wake() {
   player.classList.remove('idle')
   clearTimeout(hideTimer)
   if (isFull() && !film.paused) hideTimer=setTimeout(() => {
-    if (options.hidden && !seeking && !film.paused && !$('controls').matches(':hover') && !$('controls').matches(':focus-visible')) player.classList.add('idle')
+    if (options.hidden && !seeking && !film.paused && !$('controls').matches(':hover') && !$('controls').matches(':focus-within')) player.classList.add('idle')
   },2600)
 }
 function paint(frame) {
